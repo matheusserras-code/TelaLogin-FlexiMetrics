@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - FlexiMetrics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1>FlexiMetrics</h1>
+        <p>Sistema de Gerenciamento de Alunos</p>
+
+        <form action="/login" method="POST" class="login-form">
+            <div class="form-group">
+                <label for="email">Email ou Usuário:</label>
+                <input 
+                    type="text" 
+                    id="email" 
+                    name="email" 
+                    placeholder="Digite seu email ou usuário"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="senha">Senha:</label>
+                <input 
+                    type="password" 
+                    id="senha" 
+                    name="senha" 
+                    placeholder="Digite sua senha"
+                    required
+                >
+            </div>
+
+            <div class="form-options">
+                <label>
+                    <input type="checkbox" name="lembrar" id="lembrar">
+                    Lembrar meus dados
+                </label>
+                <a href="/recuperar-senha">Esqueceu a senha?</a>
+            </div>
+
+            <button type="submit" class="btn-login">Entrar</button>
+        </form>
+
+        <div class="register-section">
+            <p>Não possui uma conta?</p>
+            <a href="registro.html">Criar conta</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

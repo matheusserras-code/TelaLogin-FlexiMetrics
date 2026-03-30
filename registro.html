@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta - FlexiMetrics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="register-container">
+        <h1>Criar Conta</h1>
+        <p>FlexiMetrics - Sistema de Gerenciamento de Alunos</p>
+
+        <form action="/registro" method="POST" class="register-form" id="formRegistro">
+            <div class="form-group">
+                <label for="nome">Nome Completo:</label>
+                <input 
+                    type="text" 
+                    id="nome" 
+                    name="nome" 
+                    placeholder="Digite seu nome completo"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="profissao">Tipo de Profissional:</label>
+                <select id="profissao" name="profissao" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="personal">Personal Trainer</option>
+                    <option value="professor">Professor de Educação Física</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    placeholder="Digite seu email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="confirmar-email">Confirmar Email:</label>
+                <input 
+                    type="email" 
+                    id="confirmar-email" 
+                    name="confirmar-email" 
+                    placeholder="Confirme seu email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="senha">Senha:</label>
+                <input 
+                    type="password" 
+                    id="senha" 
+                    name="senha" 
+                    placeholder="Crie uma senha segura"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="confirmar-senha">Confirmar Senha:</label>
+                <input 
+                    type="password" 
+                    id="confirmar-senha" 
+                    name="confirmar-senha" 
+                    placeholder="Confirme sua senha"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="telefone">Telefone (Opcional):</label>
+                <input 
+                    type="tel" 
+                    id="telefone" 
+                    name="telefone" 
+                    placeholder="(11) 98765-4321"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="cref">CREF (Opcional):</label>
+                <input 
+                    type="text" 
+                    id="cref" 
+                    name="cref" 
+                    placeholder="Seu número de CREF"
+                >
+            </div>
+
+            <div class="form-options">
+                <label>
+                    <input type="checkbox" name="termos" id="termos" required>
+                    Concordo com os termos e condições
+                </label>
+            </div>
+
+            <button type="submit" class="btn-register">Criar Conta</button>
+        </form>
+
+        <div class="login-section">
+            <p>Já possui uma conta?</p>
+            <a href="index.html">Fazer login</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
